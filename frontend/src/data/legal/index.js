@@ -12,7 +12,7 @@ export const illustrations = Object.fromEntries(
 export const contracts = neotyra
 
 export const WINTERSEHN_URL = import.meta.env.DEV
-  ? 'http://localhost:5173'
+  ? 'http://localhost:7121'
   : 'https://wintersehn.ch'
 
-export const SWISSFY_URL = import.meta.env.DEV ? 'http://localhost:5175' : 'https://swissfy.ch'
+export const SWISSFY_URL = import.meta.env.DEV ? 'http://localhost:7131' : 'https://swissfy.ch'
