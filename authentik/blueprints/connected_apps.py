@@ -15,6 +15,14 @@ APPS = [
             "updated": "GOVEX_SWISSFY_ACCOUNT_UPDATED_URL",
         },
     ),
+    (
+        "neotyra",
+        "GOVEX_NEOTYRA_CLIENT_ID",
+        {
+            "deleted": "GOVEX_NEOTYRA_ACCOUNT_DELETED_URL",
+            "updated": "GOVEX_NEOTYRA_ACCOUNT_UPDATED_URL",
+        },
+    ),
 ]
 
 
